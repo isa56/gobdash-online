@@ -181,7 +181,6 @@ recarregar a página.
 
 ## Estado atual e próximos pontos de integração
 
-- Tabuleiro ainda não foi implementado, nem o movimento dentro dele.
 - A aplicação roda offline com dados e comunicação mockados.
 - O WebSocket está preparado para eventos tipados de entrada e saída, mas `mockMode` está habilitado em `socketService`.
 - O REST de salas também está mockado em `roomService`.
